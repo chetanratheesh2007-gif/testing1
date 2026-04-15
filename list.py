@@ -1,0 +1,12 @@
+s1={
+    "english":70,
+    "python":90,
+    "maths":90
+    }
+s2={
+    "english":78,
+    "python":98,
+    "maths":70
+    }
+cl=[s1,s2]
+print(cl)

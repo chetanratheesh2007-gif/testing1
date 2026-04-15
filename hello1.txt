@@ -1,0 +1,4 @@
+apple is red
+cat is black
+orange is orange
+ball is red
